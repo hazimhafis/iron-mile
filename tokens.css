@@ -1,0 +1,59 @@
+/* Hallmark · genre: atmospheric · theme: custom · tone: luxury
+ * paper: dark ink · display: expanded poster sans · accent: Harley orange
+ * audience: riders, couples, and groups · use: request work or a pickup
+ */
+:root {
+  --color-paper: oklch(15% 0 0);
+  --color-paper-2: oklch(19.1% 0.012 50);
+  --color-paper-3: oklch(23.9% 0.016 48);
+  --color-rule: oklch(32% 0.02 48);
+  --color-neutral: oklch(48% 0.02 50);
+  --color-muted: oklch(78% 0.02 70);
+  --color-ink: oklch(95.4% 0.013 82);
+  --color-accent: oklch(67.6% 0.189 42);
+  --color-accent-deep: oklch(53.9% 0.162 40);
+  --color-accent-ink: oklch(15% 0 0);
+  --color-cream: oklch(95.4% 0.013 82);
+  --color-focus: oklch(67.6% 0.189 42);
+  --color-danger: oklch(72% 0.16 28);
+  --color-placeholder: oklch(23.9% 0 0);
+
+  --font-display: var(--font-unbounded), "Arial Black", Impact, sans-serif;
+  --font-body: var(--font-poppins), system-ui, sans-serif;
+  --font-wordmark: var(--font-unbounded), "Arial Black", Impact, sans-serif;
+
+  --space-3xs: 0.125rem;
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --space-4xl: 9rem;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 2.75rem;
+  --text-display-s: clamp(2.25rem, 4vw + 1rem, 3.75rem);
+  --text-display: clamp(2.75rem, 6vw + 1rem, 5.5rem);
+  --text-stat: clamp(5.5rem, 18vw, 10.5rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  --rule-hair: 1px;
+  --rule-thick: 2px;
+  --radius-chip: 999px;
+  --page-gutter: clamp(1rem, 4vw, 3.5rem);
+  --measure: 65ch;
+}

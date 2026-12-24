@@ -1,0 +1,54 @@
+[
+  {
+    "date": "2026-12-24",
+    "macrostructure": "Marquee Hero",
+    "theme": "custom",
+    "theme_axes": "dark / expanded-poster / Harley orange",
+    "vibe": "scoreboard shop, orange pills",
+    "enrichment": "Harley ride video and photographs",
+    "brief": "Iron Mile · Harley hero video, photo fill, 3D seal",
+    "scope": "app"
+  },
+  {
+    "date": "2026-12-24",
+    "macrostructure": "Index-First",
+    "theme": "Atelier",
+    "enrichment": "none",
+    "brief": "Iron Mile · five-look picker"
+  },
+  {
+    "date": "2026-12-24",
+    "macrostructure": "Split Studio",
+    "theme": "Brutal",
+    "enrichment": "placeholder photograph slot",
+    "brief": "Iron Mile · Yard look"
+  },
+  {
+    "date": "2026-12-24",
+    "macrostructure": "Long Document",
+    "theme": "Newsprint",
+    "enrichment": "none",
+    "brief": "Iron Mile · Ledger look"
+  },
+  {
+    "date": "2026-12-24",
+    "macrostructure": "Manifesto",
+    "theme": "Midnight",
+    "enrichment": "none",
+    "brief": "Iron Mile · Night look"
+  },
+  {
+    "date": "2026-12-24",
+    "macrostructure": "Marquee Hero",
+    "theme": "Sport",
+    "enrichment": "none",
+    "brief": "Iron Mile · Road look"
+  },
+  {
+    "date": "2026-12-24",
+    "macrostructure": "Stat-Led",
+    "theme": "Atelier",
+    "enrichment": "none",
+    "brief": "Iron Mile · Bench look"
+  }
+]

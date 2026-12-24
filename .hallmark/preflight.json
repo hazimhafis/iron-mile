@@ -1,0 +1,5 @@
+{
+  "scannedAt": "2026-12-24",
+  "framework": "Next.js 16 App Router",
+  "notes": "Greenfield scaffold. Geist replaced with Playfair Display + Newsreader. shadcn tokens remapped to Atelier."
+}
